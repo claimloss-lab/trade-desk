@@ -15,7 +15,7 @@
 </style></head><body><div class="wrap">
 <a class="back" href="index.html">← Research</a>
 <div class="ticker">NVDA</div>
-<div class="meta">Thesis · 2026-12-01</div>
+<div class="meta">Thesis · 2026-12-02</div>
 <h1>NVDA — NVIDIA Corporation | Tongz House Style Thesis Memo</h1>
 <blockquote>เอกสารวิจัยเพื่อการศึกษา ไม่ใช่คำแนะนำซื้อ/ขาย/ถือ; มุมมองระยะยาว และตัวเลขแยกเป็น Reported / Guidance / Consensus / Scenario[1]</blockquote>
 <p>&gt;</p>
@@ -25,6 +25,12 @@
 <li><b>สถานะ thesis:</b> <b>ยังไม่ถูกหักล้าง แต่ความเสี่ยงกระจุกตัวและ execution สูงขึ้น</b>[1]. Q2 FY2027 รายได้และ Data Center โตสามหลัก พร้อม gross margin สูง; อย่างไรก็ดี customer concentration, China/export control, supply commitments และ customer ROI ยังเป็นตัวแปรสำคัญ (source: sources/NVDA/10-q-fy2027-q2.md).[1]</li>
 <li><b>Judgment:</b> แกนหลักคือ platform ที่รวม GPU, networking, systems และ CUDA/software; สิ่งที่ต้องพิสูจน์ต่อคือการขยายจาก training ไป inference/agents และการที่ลูกค้าปลายทาง monetize compute ได้จริง[1]</li>
 <li><b>ไม่ใช่คำแนะนำการลงทุน:</b> memo นี้ใช้ติดตามหลักฐานและ kill conditions ไม่ได้ให้ buy/sell/hold recommendation[1]</li>
+<h2>Thesis Update — 2 ธ.ค. 2026: Vera Rubin EC2 availability บน AWS</h2>
+<li><b>Fact / Reported:</b> NVIDIA ระบุว่า Amazon EC2 P7-VeraRubin UltraServers และ P7-Rubin instances รวมถึง Vera Rubin NVL72 เปิดให้บริการทั่วไปแล้ว (GA). บริษัทระบุ compute 2.3x เทียบ P6e-GB300 UltraServers และ 2.6x เทียบ P6-B300 instances; เป็นการเปรียบเทียบที่บริษัทเผยแพร่ ไม่ใช่ benchmark อิสระ. (source: <code>sources/NVDA/aws-vera-rubin-ga-2026-12-01.md</code>; <a href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2/">NVIDIA Blog, 1 Dec 2026</a>)</li>
+<li><b>Guidance / Scenario:</b> NVIDIA/AWS ย้ำแผนเดิมเพิ่ม NVIDIA GPUs อีก 2 ล้านตัวบน AWS infrastructure ในปี 2027–2028; เป็นแผนอนาคตที่ประกาศไว้ก่อน ไม่ใช่คำสั่งซื้อใหม่หรือรายได้ที่รับรู้. ไม่มีการเปลี่ยน reported results หรือ financial guidance และไม่มีการเปิดเผยรายได้/อัตราการใช้งาน/ROI จาก GA ครั้งนี้. (source เดียวกัน)</li>
+<li><b>Interpretation:</b> GA เปลี่ยนหลักฐานจาก roadmap/preview เป็น availability จริงบน cloud hyperscale; แต่ availability ไม่ยืนยันจำนวนลูกค้าที่ deploy, utilization, demand, conversion เป็นรายได้ NVIDIA หรือ economics.</li>
+<li><b>Judgment:</b> เพิ่มเป็น product-availability milestone ที่สนับสนุน platform reach; คง thesis, estimates และ bull/base/bear ไว้จนมีข้อมูล adoption, utilization, shipment/revenue conversion และ customer ROI. ไม่อนุมานรายได้หรือ demand จาก GA/แผน GPU.</li>
+<li><b>Consensus:</b> analyst snapshot ใน <code>sources/NVDA/analyst-monitor-state.json</code> checked 1 ธ.ค. แสดง 63 analysts และ mean target $242.43; snapshot predates/does not establish any post-catalyst revision independently. ไม่พบการยืนยัน revision หลังข่าวจากต้นฉบับโบรกเกอร์.</li>
 <h2>Thesis Update — 1 ธ.ค. 2026: NVIDIA × Cerebras แยกงาน inference</h2>
 <li><b>เหตุผล:</b> NVIDIA และ Cerebras ประกาศความร่วมมือหลายปีด้าน inference software และระบบระดับ rack เป็นหลักฐานใหม่ด้าน agentic inference หลังงบ Q3 FY2027. (source: <code>sources/NVDA/cerebras-inference-collaboration-2026-12-01.md</code>; <a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference">NVIDIA</a>)</li>
 <li><b>Fact / Reported:</b> ระบบเริ่มต้นใช้ NVIDIA GB300 NVL72 ประมวลผล prompt และ Cerebras CS-3 สร้าง token โดย NVIDIA Dynamo ประสานงาน บริษัทระบุว่าเริ่มติดตั้งใน data center ของลูกค้าแล้ว แต่ไม่ได้ระบุจำนวน ส่วน Cerebras Cloud คาดว่าจะเปิดใช้ภายในปีนี้ ยังไม่ใช่สถานะเปิดใช้แล้ว. (source: <code>sources/NVDA/cerebras-inference-collaboration-2026-12-01.md</code>)</li>

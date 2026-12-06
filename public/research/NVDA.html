@@ -15,16 +15,22 @@
 </style></head><body><div class="wrap">
 <a class="back" href="index.html">← Research</a>
 <div class="ticker">NVDA</div>
-<div class="meta">Thesis · 2026-12-05</div>
+<div class="meta">Thesis · 2026-12-06</div>
 <h1>NVDA — NVIDIA Corporation | Tongz House Style Thesis Memo</h1>
 <blockquote>เอกสารวิจัยเพื่อการศึกษา ไม่ใช่คำแนะนำซื้อ/ขาย/ถือ; มุมมองระยะยาว และตัวเลขแยกเป็น Reported / Guidance / Consensus / Scenario[1]</blockquote>
 <p>&gt;</p>
-<blockquote><b>อัปเดต 2026-12-02:</b> เพิ่มหลักฐาน Vera Rubin GA บน AWS; ผลล่าสุดที่ตรวจคือ Q3 FY2027 และเก็บบันทึกก่อนหน้าเป็นประวัติ ไม่ใช่ข้อมูลปัจจุบันทั้งหมด.</blockquote>
+<blockquote><b>อัปเดต 2026-12-06:</b> เพิ่มหลักฐานการแข่งขันชิปจีนจากการส่งมอบคลัสเตอร์ Moore Threads; คงประเด็นความเสี่ยง internal control และผลล่าสุด Q3 FY2027 โดยแยก Fact / Interpretation / Judgment.</blockquote>
 <h3>1. Company snapshot</h3>
 <li><b>คำถามลงทุน:</b> NVIDIA จะรักษาการเติบโตและผลตอบแทนจาก AI compute ได้หรือไม่ เมื่อฐานรายได้ Data Center ใหญ่ขึ้นมาก ลูกค้าสร้าง custom silicon เอง และบริษัทผูกเงินกับ supply/capacity ล่วงหน้า?[1]</li>
 <li><b>สถานะ thesis:</b> <b>แกน platform ยังไม่ถูกหักล้าง แต่ความเสี่ยง governance และ internal control สูงขึ้นอย่างมีนัยสำคัญ</b>. Q3 FY2027 รายได้และ Data Center โตสามหลัก พร้อม gross margin สูง; customer concentration, China/export control, supply commitments และ customer ROI ยังสำคัญ (source: <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">SEC Q3 release</a>; <code>sources/NVDA/10-q-fy2027-q2.md</code>).</li>
 <li><b>Judgment:</b> แกนหลักคือ platform ที่รวม GPU, networking, systems และ CUDA/software; สิ่งที่ต้องพิสูจน์ต่อคือการขยายจาก training ไป inference/agents และการที่ลูกค้าปลายทาง monetize compute ได้จริง[1]</li>
 <li><b>ไม่ใช่คำแนะนำการลงทุน:</b> memo นี้ใช้ติดตามหลักฐานและ kill conditions ไม่ได้ให้ buy/sell/hold recommendation[1]</li>
+<h2>Thesis Update — 6 ธ.ค. 2026: คู่แข่งจีนส่งมอบ GPU สำหรับคลัสเตอร์ขนาดใหญ่</h2>
+<p><b>Fact / รายงานบริษัทคู่แข่ง:</b> Moore Threads ระบุว่าส่งมอบ MTT S5000 จำนวน 20,000 การ์ดสำหรับคลัสเตอร์เดียวครบแล้ว และได้รับ feedback จากลูกค้าปลายทางว่าติดตั้งและเปิดเครื่องครบ ตั้งใจใช้ฝึกโมเดลใหญ่และรองรับ inference; เป็นการส่งมอบโครงการเดียว ไม่ใช่จำนวนลูกค้าหรือส่วนแบ่งตลาดทั้งหมด. <a href="https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-07/688795_20261207_YBIN.pdf">เอกสารเปิดเผย Moore Threads / SSE (ลงวันที่ 7 ธ.ค.)</a>; <a href="https://ai123.com/newshub/20043">AI123 เผยแพร่ 6 ธ.ค. 17:40 น.ไทย</a>.</p>
+<p><b>ขอบเขตหลักฐาน:</b> บริษัทไม่เปิดเผยชื่อลูกค้า มูลค่าสัญญา ผลรับรู้รายได้ หรือ benchmark การฝึกเทียบ NVIDIA; การเปิดเครื่องไม่เท่ากับยืนยันประสิทธิภาพ การใช้งานเต็มกำลัง หรือ economics. บริษัทระบุคำสั่งซื้อใหม่มีความไม่แน่นอนและรายได้ขึ้นกับเกณฑ์รับรู้ตามงวด.</p>
+<p><b>Interpretation:</b> การส่งมอบระดับนี้เพิ่มหลักฐานว่าชิปท้องถิ่นอาจเป็นทางเลือกในตลาดจีนซึ่งเผชิญ export controls; หากลูกค้าใช้แทน NVIDIA อย่างต่อเนื่อง อาจกดส่วนแบ่งหรือ pricing power ในจีน แต่ยังไม่มีหลักฐานว่าการส่งมอบนี้แย่งออเดอร์ NVIDIA หรือกระทบรายได้/กำไรเท่าใด.</p>
+<p><b>Judgment / Reported / Guidance / Scenario:</b> คง thesis platform และตัวเลข Q3 FY2027/Q4 guidance เดิม; เพิ่มคู่แข่งจีนเป็นหลักฐานติดตาม ไม่เปลี่ยนประมาณการจากโครงการเดียว และยังคงความเสี่ยง governance/control จาก NT 10-Q. Upside ของคู่แข่งต้องพิสูจน์ด้วย deployments ซ้ำ benchmark อิสระ ซอฟต์แวร์/ต้นทุนรวม และส่วนแบ่งตลาด; ติดตาม disclosure รายได้ NVIDIA และข้อจำกัดส่งออกต่อไป.</p>
+<p><b>Analyst revisions ณ 6 ธ.ค. 2026:</b> ยังไม่มี revision หลังข่าวนี้ที่ตรวจยืนยันจากต้นฉบับโบรกเกอร์ในการตรวจรอบนี้; ไม่ได้หมายความว่าไม่มี.</p>
 <h2>Thesis Update — 4 ธ.ค. 2026: เลื่อน 10-Q และพบจุดอ่อนการควบคุมภายใน</h2>
 <p><b>Fact / รายงานหลังตลาด 4 ธ.ค. 2026:</b> NVIDIA ยื่นแบบ NT 10-Q เวลา 16:45 ET แจ้งเลื่อนยื่น 10-Q สำหรับไตรมาสสิ้นสุด 25 ต.ค. บริษัทตั้งใจยื่นภายในระยะขยาย ซึ่งแบบฟอร์มระบุ 5 วันปฏิทินหลังวันครบกำหนด; ยังไม่ใช่การยื่น 10-Q ฉบับสมบูรณ์. <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">SEC NT 10-Q (4 ธ.ค. 2026)</a>.</p>
 <p><b>Fact / ธรรมาภิบาลและบัญชี:</b> บริษัทระบุว่าการสอบสวนอิสระของบอร์ดยังดำเนินอยู่ รวมถึงตรวจว่ามีการฝ่าฝืนกฎควบคุมการส่งออกหรือไม่ และระบุ material weaknesses ใน internal control over financial reporting จาก control environment และการรายงานความสัมพันธ์/ความขัดแย้งทางผลประโยชน์ บริษัทกำลังทบทวนการส่งผลิตภัณฑ์ควบคุมบางรายการในไต้หวันและผลทางบัญชี/การเปิดเผยที่อาจเกี่ยวข้อง การตรวจสอบยังไม่ใช่ข้อสรุปว่าทำผิด. <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">SEC NT 10-Q (4 ธ.ค. 2026)</a>.</p>

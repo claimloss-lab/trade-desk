@@ -23,9 +23,9 @@
           "atrTP": 2.5409,
           "atrValue": 0.0536,
           "atrUpdated": "2026-08-14",
-          "srSupport": 2.0388,
-          "srResist": 2.2977,
-          "srUpdated": "2026-12-02",
+          "srSupport": 2.0406,
+          "srResist": 2.2997,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -42,9 +42,9 @@
           "atrTP": 55.798,
           "atrValue": 1.516,
           "atrUpdated": "2026-08-14",
-          "srSupport": 35.8024,
-          "srResist": 52.7982,
-          "srUpdated": "2026-12-02",
+          "srSupport": 35.834,
+          "srResist": 52.8449,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -61,9 +61,9 @@
           "atrTP": 3.1818,
           "atrValue": 0.1073,
           "atrUpdated": "2026-08-14",
-          "srSupport": 1.9783,
-          "srResist": 2.555,
-          "srUpdated": "2026-12-02",
+          "srSupport": 1.9801,
+          "srResist": 2.5573,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -76,9 +76,9 @@
           "parentTicker": "CRWD",
           "conversion": 250,
           "drCurrency": "USD",
-          "srSupport": 25.6755,
-          "srResist": 37.8469,
-          "srUpdated": "2026-12-02",
+          "srSupport": 27.6326,
+          "srResist": 37.8803,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -95,9 +95,9 @@
           "atrTP": 6.778,
           "atrValue": 0.1427,
           "atrUpdated": "2026-08-14",
-          "srSupport": 4.4788,
-          "srResist": 5.9525,
-          "srUpdated": "2026-12-02",
+          "srSupport": 4.4827,
+          "srResist": 5.9578,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -114,9 +114,9 @@
           "atrTP": 2.2642,
           "atrValue": 0.0681,
           "atrUpdated": "2026-08-14",
-          "srSupport": 1.8928,
-          "srResist": 2.4489,
-          "srUpdated": "2026-12-02",
+          "srSupport": 1.8945,
+          "srResist": 2.4511,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -133,9 +133,9 @@
           "atrTP": 8.9533,
           "atrValue": 0.1844,
           "atrUpdated": "2026-08-14",
-          "srSupport": 8.2199,
-          "srResist": 9.4291,
-          "srUpdated": "2026-12-02",
+          "srSupport": 8.2271,
+          "srResist": 9.4375,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -152,9 +152,9 @@
           "atrTP": 39.8292,
           "atrValue": 0.8597,
           "atrUpdated": "2026-08-14",
-          "srSupport": 21.2962,
-          "srResist": 40.5871,
-          "srUpdated": "2026-12-02",
+          "srSupport": 21.315,
+          "srResist": 40.623,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -171,10 +171,10 @@
           "atrTP": 15.0196,
           "atrValue": 0.6065,
           "atrUpdated": "2026-08-14",
-          "srSupport": 10.4942,
-          "srResist": 14.2475,
-          "srUpdated": "2026-12-02",
-          "srResistIsExt": false
+          "srSupport": 10.5035,
+          "srResist": 16.5818,
+          "srUpdated": "2026-12-06",
+          "srResistIsExt": true
         },
         {
           "ticker": "PLTR06",
@@ -190,9 +190,9 @@
           "atrTP": 4.558,
           "atrValue": 0.1993,
           "atrUpdated": "2026-08-14",
-          "srSupport": 3.2457,
-          "srResist": 4.7287,
-          "srUpdated": "2026-12-02",
+          "srSupport": 3.2486,
+          "srResist": 4.7329,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -209,9 +209,9 @@
           "atrTP": 21.2432,
           "atrValue": 0.3811,
           "atrUpdated": "2026-08-14",
-          "srSupport": 17.0485,
-          "srResist": 21.2239,
-          "srUpdated": "2026-12-02",
+          "srSupport": 17.0635,
+          "srResist": 21.2427,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -228,9 +228,9 @@
           "atrTP": 6.3519,
           "atrValue": 0.234,
           "atrUpdated": "2026-08-14",
-          "srSupport": 4.323,
-          "srResist": 6.2582,
-          "srUpdated": "2026-12-02",
+          "srSupport": 4.3268,
+          "srResist": 6.2638,
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         },
         {
@@ -625,7 +625,7 @@
           "atrUpdated": "2026-08-14",
           "srSupport": 101.19,
           "srResist": 162.52,
-          "srUpdated": "2026-12-02",
+          "srUpdated": "2026-12-06",
           "srResistIsExt": false
         }
       ],
@@ -6565,12 +6565,10 @@
     }
   ],
   "_srAlerts": {
-    "MSFT_resist": "2026-11-05T03:00:17.509Z",
-    "LLY_resist": "2026-11-11T03:00:16.495Z",
-    "AVGO_support": "2026-11-02T03:00:57.625Z",
+    "LLY_resist": "2026-12-06T03:00:43.505Z",
     "GOOG_support": "2026-11-24T03:00:38.637Z",
     "ASML_support": "2026-11-25T03:00:29.332Z",
-    "ORCL_support": "2026-11-26T03:00:56.272Z",
+    "ORCL_support": "2026-12-06T03:00:43.505Z",
     "QQQM_support": "2026-11-26T03:00:56.272Z",
     "SNOW_support": "2026-11-25T03:00:29.332Z",
     "MRVL_support": "2026-11-22T03:00:31.950Z",
@@ -6579,7 +6577,8 @@
     "PLTR_support": "2026-11-18T03:00:09.075Z",
     "AMZN_resist": "2026-11-19T03:00:33.265Z",
     "MSFT_support": "2026-11-29T03:00:46.649Z",
-    "AMZN_support": "2026-11-26T03:00:56.272Z"
+    "AMZN_support": "2026-11-26T03:00:56.272Z",
+    "PANW_resist": "2026-12-06T03:00:43.505Z"
   },
   "summary": {
     "totalPorts": 10,

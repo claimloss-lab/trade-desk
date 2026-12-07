@@ -1,9 +1,9 @@
 {
   "signals": {
-    "content": "📉 EMA cross-down alert — daily close (2026-12-07 08:15)\n• AMZN80 (AMZN) ปิด 254.52 ต่ำกว่า EMA20 257.32\n• AMZN80 (AMZN) ปิด 254.52 ต่ำกว่า EMA50 256.52\n• AVGO80 (AVGO) ปิด 317.18 ต่ำกว่า EMA20 328.72\n• AVGO80 (AVGO) ปิด 317.18 ต่ำกว่า EMA50 337.46\n• GOOG80 (GOOGL) ปิด 285.39 ต่ำกว่า EMA20 289.17\n• MRVL80 (MRVL) ปิด 151.91 ต่ำกว่า EMA20 156.26\n• QQQM19 (QQQM) ปิด 269.52 ต่ำกว่า EMA20 273.47\nหมายเหตุ: เป็นสัญญาณเทคนิคจากหุ้นแม่ ไม่ใช่คำสั่งซื้อ/ขาย และยังไม่ได้แปลงเป็นราคา DR\n",
-    "updatedAt": "2026-12-07T01:15:49Z",
+    "content": "🎯 Portfolio pullback scan — US close — 2026-12-08\n【ถืออยู่ ราคาเข้าแนวรับ】\n• ORCL — $93.19, swing low $92.28 (ห่าง 0.99%), trend down; ORCL (Dime), ratio 1:1. กรอบลงแรง—รอ confirmation และมีเงินสดก่อนเพิ่ม\n• AMZN — $254.70, แนวรับ $229.36 (ห่าง 11.05%), pullback, trend up; AMZN80 (4,000:1). น่าจับตา แต่ playbook ระบุให้รอสภาพคล่องและยังต้องติดตาม AWS\n• MSFT — $453.40, แนวรับ $446.13 (ห่าง 1.63%), pullback, trend up; MSFT80 (2,000:1). ใกล้แนวรับแต่ถือกระจุกตัวสูง—playbook ให้ลดก่อนเพิ่ม\n• NVDA — $129.54, แนวรับ $124.50 (ห่าง 4.05%), pullback, trend down; NVDA80 (200:1). Thesis ยังหนุนแต่แนวโน้มลง—รอ confirmation/มีเงินสดก่อน\n【Watchlist (เฝ้าดู ไม่ถือ)】\n• CEG — $241.02, swing low $230.53 (ห่าง 4.55%), trend down; thesis ใน watch_pool ยัง pending — ยังไม่ใช่ candidate ที่ผ่านการวิจัยพื้นฐานครบ\nsource: Yahoo technical จาก scripts/support.py --all; portfolio.json, watch_pool.json และ playbook เฉพาะตัวที่ผ่านเกณฑ์\n— ณ US close 2026-12-08 · ไม่ใช่คำแนะนำการลงทุน",
+    "updatedAt": "2026-12-07T20:08:58Z",
     "discordUrl": "https://discord.com/channels/1542575495021985835/1543408231395893248",
-    "sourceJob": "EMA Cross-Down Monitor (20/50/100/200)"
+    "sourceJob": "Portfolio Pullback Monitor (US close)"
   },
   "morningAiNews": {
     "content": "**AI & Tech Market Morning Wrap — 7 ธ.ค. 2026**\nไม่พบข่าว material ที่ยืนยันได้ในช่วง 24 ชั่วโมงจากแหล่งที่ตรวจสำเร็จ; จึงไม่มี Top Stories, Analyst Actions หรือ market mover ให้รายงาน. **Coverage gap:** DeepMind/NVIDIA RSS parse ไม่ได้; AMD/Microsoft/TSMC ตอบ 403. ไม่ควรตีความว่าไม่มีข่าวทั้งตลาด. [Fact]\n\nSources: https://openai.com/news/rss.xml · https://blog.google/technology/ai/rss/ · https://aws.amazon.com/blogs/machine-learning/feed/ · https://engineering.fb.com/feed/ · https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom",

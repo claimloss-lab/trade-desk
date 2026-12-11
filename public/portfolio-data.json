@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:56:41.144Z",
-  "exportDateTH": "11 ธันวาคม 2569 เวลา 09:56",
+  "exportDate": "2026-12-11T02:57:12.710Z",
+  "exportDateTH": "11 ธันวาคม 2569 เวลา 09:57",
   "portfolios": [
     {
       "id": "dr1",
@@ -160,7 +160,7 @@
         {
           "ticker": "PANW80",
           "qty": 2382,
-          "buyPrice": 5.37,
+          "buyPrice": 5.32,
           "id": 11,
           "sector": "Tech",
           "underlying": "Palo Alto",

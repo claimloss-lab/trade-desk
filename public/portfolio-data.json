@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:56:07.297Z",
+  "exportDate": "2026-12-11T02:56:41.144Z",
   "exportDateTH": "11 ธันวาคม 2569 เวลา 09:56",
   "portfolios": [
     {
@@ -69,7 +69,7 @@
         {
           "ticker": "CRWD80",
           "qty": 1200,
-          "buyPrice": 13.97,
+          "buyPrice": 14.03,
           "id": 4,
           "sector": "Tech",
           "underlying": "CrowdStrike",

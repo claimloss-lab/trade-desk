@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:55:32.260Z",
+  "exportDate": "2026-12-11T02:55:49.596Z",
   "exportDateTH": "11 ธันวาคม 2569 เวลา 09:55",
   "portfolios": [
     {
@@ -159,7 +159,7 @@
         },
         {
           "ticker": "PANW80",
-          "qty": 3982,
+          "qty": 2382,
           "buyPrice": 5.37,
           "id": 11,
           "sector": "Tech",
@@ -634,6 +634,19 @@
     }
   ],
   "transactions": [
+    {
+      "id": 1796957746595,
+      "ticker": "PANW80",
+      "type": "sell",
+      "date": "2026-12-11",
+      "price": 15.65,
+      "qty": 1600,
+      "fee": 0,
+      "note": "ขายออก (auto-log จากการแก้จำนวน)",
+      "realizedPnl": 16448,
+      "portId": "dr1",
+      "auto": true
+    },
     {
       "id": 1796957729248,
       "ticker": "CRWD80",
@@ -6594,7 +6607,7 @@
   "summary": {
     "totalPorts": 10,
     "totalStocks": 44,
-    "totalTransactions": 95,
-    "totalNetWorth": "฿1,739,585.88"
+    "totalTransactions": 96,
+    "totalNetWorth": "฿1,714,545.88"
   }
 }

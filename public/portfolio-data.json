@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:55:04.812Z",
+  "exportDate": "2026-12-11T02:55:11.432Z",
   "exportDateTH": "11 ธันวาคม 2569 เวลา 09:55",
   "portfolios": [
     {
@@ -258,7 +258,7 @@
           "srResistIsExt": false
         }
       ],
-      "cash": 39442,
+      "cash": 39442.1,
       "snapshots": []
     },
     {
@@ -6582,6 +6582,6 @@
     "totalPorts": 10,
     "totalStocks": 44,
     "totalTransactions": 94,
-    "totalNetWorth": "฿1,753,265.70"
+    "totalNetWorth": "฿1,753,265.80"
   }
 }

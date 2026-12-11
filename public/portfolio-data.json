@@ -68,7 +68,7 @@
         },
         {
           "ticker": "CRWD80",
-          "qty": 1200,
+          "qty": 1300,
           "buyPrice": 14.03,
           "id": 4,
           "sector": "Tech",
@@ -159,7 +159,7 @@
         },
         {
           "ticker": "PANW80",
-          "qty": 2382,
+          "qty": 2816,
           "buyPrice": 5.32,
           "id": 11,
           "sector": "Tech",
@@ -258,7 +258,7 @@
           "srResistIsExt": false
         }
       ],
-      "cash": 39442.18,
+      "cash": 15140.28,
       "snapshots": []
     },
     {

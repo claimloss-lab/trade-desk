@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:55:17.031Z",
+  "exportDate": "2026-12-11T02:55:32.260Z",
   "exportDateTH": "11 ธันวาคม 2569 เวลา 09:55",
   "portfolios": [
     {
@@ -68,7 +68,7 @@
         },
         {
           "ticker": "CRWD80",
-          "qty": 1600,
+          "qty": 1200,
           "buyPrice": 13.97,
           "id": 4,
           "sector": "Tech",
@@ -634,6 +634,19 @@
     }
   ],
   "transactions": [
+    {
+      "id": 1796957729248,
+      "ticker": "CRWD80",
+      "type": "sell",
+      "date": "2026-12-11",
+      "price": 34.2,
+      "qty": 400,
+      "fee": 0,
+      "note": "ขายออก (auto-log จากการแก้จำนวน)",
+      "realizedPnl": 8092.000000000002,
+      "portId": "dr1",
+      "auto": true
+    },
     {
       "id": 1794496927583,
       "ticker": "QQQM19",
@@ -6581,7 +6594,7 @@
   "summary": {
     "totalPorts": 10,
     "totalStocks": 44,
-    "totalTransactions": 94,
-    "totalNetWorth": "฿1,753,265.88"
+    "totalTransactions": 95,
+    "totalNetWorth": "฿1,739,585.88"
   }
 }

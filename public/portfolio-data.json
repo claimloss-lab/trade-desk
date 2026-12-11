@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:55:49.596Z",
+  "exportDate": "2026-12-11T02:55:58.979Z",
   "exportDateTH": "11 ธันวาคม 2569 เวลา 09:55",
   "portfolios": [
     {
@@ -178,7 +178,7 @@
         },
         {
           "ticker": "PLTR06",
-          "qty": 7600,
+          "qty": 5600,
           "buyPrice": 3.03,
           "id": 12,
           "sector": "Tech",
@@ -634,6 +634,19 @@
     }
   ],
   "transactions": [
+    {
+      "id": 1796957755963,
+      "ticker": "PLTR06",
+      "type": "sell",
+      "date": "2026-12-11",
+      "price": 4.1,
+      "qty": 2000,
+      "fee": 0,
+      "note": "ขายออก (auto-log จากการแก้จำนวน)",
+      "realizedPnl": 2139.9999999999995,
+      "portId": "dr1",
+      "auto": true
+    },
     {
       "id": 1796957746595,
       "ticker": "PANW80",
@@ -6607,7 +6620,7 @@
   "summary": {
     "totalPorts": 10,
     "totalStocks": 44,
-    "totalTransactions": 96,
-    "totalNetWorth": "฿1,714,545.88"
+    "totalTransactions": 97,
+    "totalNetWorth": "฿1,706,345.88"
   }
 }

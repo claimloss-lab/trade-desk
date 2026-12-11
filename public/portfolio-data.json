@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "exportDate": "2026-11-12T15:23:17.411Z",
-  "exportDateTH": "12 พฤศจิกายน 2569 เวลา 22:23",
+  "exportDate": "2026-12-11T02:55:04.812Z",
+  "exportDateTH": "11 ธันวาคม 2569 เวลา 09:55",
   "portfolios": [
     {
       "id": "dr1",
@@ -258,7 +258,7 @@
           "srResistIsExt": false
         }
       ],
-      "cash": 9126.47,
+      "cash": 39442,
       "snapshots": []
     },
     {
@@ -3211,9 +3211,7 @@
       "cond": "below",
       "status": "pending",
       "addedDate": "1 ก.ย. 69",
-      "_notified": true,
-      "_notifiedAt": "2026-11-16T04:40:07.737Z",
-      "_notifiedPrice": 65.5
+      "_notified": true
     },
     {
       "id": 1788231358234,
@@ -6584,6 +6582,6 @@
     "totalPorts": 10,
     "totalStocks": 44,
     "totalTransactions": 94,
-    "totalNetWorth": "฿1,781,916.50"
+    "totalNetWorth": "฿1,753,265.70"
   }
 }

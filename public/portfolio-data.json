@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "exportDate": "2026-12-11T02:57:12.710Z",
+  "exportDate": "2026-12-11T02:57:31.686Z",
   "exportDateTH": "11 ธันวาคม 2569 เวลา 09:57",
   "portfolios": [
     {
@@ -198,7 +198,7 @@
         {
           "ticker": "QQQM19",
           "qty": 1900,
-          "buyPrice": 16.492105263157896,
+          "buyPrice": 16.5,
           "id": 13,
           "sector": "ETF",
           "underlying": "Invesco QQQM",

@@ -1,9 +1,9 @@
 {
   "signals": {
-    "content": "🎯 Portfolio pullback scan — US close — 2026-12-11\n【ถืออยู่ ราคาเข้าแนวรับ】\n• AMZN — $251.97, แนวรับ $229.36 (ห่าง 9.86%), ย่อ 1.76% ใต้ MA50, trend ขึ้น; AMZN80 (4,000:1). น่าจับตา/พิจารณาเมื่อมีเงินสดตาม trigger; เงินสดจริงยังจำกัด\n• CRWD — $230.92, แนวรับ $194.70 (ห่าง 18.60%), ย่อ 4.82% ใต้ MA50, trend ขึ้น; CRWD80 (250:1). แนวรับยังห่างมาก—รอเข้าใกล้กว่านี้และมีเงินสด\n• GOOGL — $267.31, แนวรับ $262.07 (ห่าง 2.00%), ย่อ 12.37% ใต้ MA50, trend ลง; GOOG80 (2,000:1). ใกล้แนวรับ แต่ trend ลง—รอ confirmation และมีเงินสด\n• MSFT — $441.06, แนวรับ $435.70 (ห่าง 1.23%), ย่อ 13.70% ใต้ MA50, trend ขึ้น; MSFT80 (2,000:1). ใกล้แนวรับ; playbook เตือนกระจุกตัวสูง ควรชะลอการเพิ่ม\n• NVDA — $128.42, แนวรับ $123.88 (ห่าง 3.66%), ย่อ 30.53% ใต้ MA50, trend ลง; NVDA80 (200:1). trend อ่อน—รอ confirmation และมีเงินสด\n【Watchlist (เฝ้าดู ไม่ถือ)】\n• CEG — $229.20, swing low $226.36 (ห่าง 1.25%), trend ลง; thesis pending — ยังไม่ใช่ candidate ที่ผ่านการวิจัยพื้นฐานครบ\nsource: Yahoo ผ่าน scripts/support.py; portfolio.json, watch_pool.json และ playbook/*.md · technical เป็นสัญญาณประกอบ ไม่ใช่คำแนะนำการลงทุน",
-    "updatedAt": "2026-12-14T20:15:38Z",
+    "content": "📉 EMA cross-down alert — daily close (2026-12-15 08:13)\n• SNOW06 (SNOW) ปิด 265.00 ต่ำกว่า EMA200 271.45\nหมายเหตุ: เป็นสัญญาณเทคนิคจากหุ้นแม่ ไม่ใช่คำสั่งซื้อ/ขาย และยังไม่ได้แปลงเป็นราคา DR\n",
+    "updatedAt": "2026-12-15T01:13:53Z",
     "discordUrl": "https://discord.com/channels/1542575495021985835/1543408231395893248",
-    "sourceJob": "Portfolio Pullback Monitor (US close)"
+    "sourceJob": "EMA Cross-Down Monitor (20/50/100/200)"
   },
   "morningAiNews": {
     "content": "**AI & Tech Market Morning Wrap — 14 ธ.ค. 2026 08:14 น. (กรุงเทพฯ)**\n\n**สรุป:** ไม่พบข่าวบริษัท/หน่วยงานที่ยืนยันว่าเป็น material event ในช่วง 24 ชม.ล่าสุดจาก 6 ฟีดทางการที่ตรวจสำเร็จ จึงไม่มี Top Stories, Analyst Actions หรือ market mover ให้รายงาน และไม่มีคำแนะนำลงทุน [1][2][3][4][5][6]\n\n**Coverage gaps:** Microsoft AI, Anthropic, AMD, Broadcom, TSMC และ Mistral ตรวจฟีดไม่สำเร็จ (403/404 ตามแหล่ง) จึงห้ามตีความว่าไม่มีข่าวจากบริษัทเหล่านี้; analyst action และข้อมูลราคาไม่ถูกรายงานตามขอบเขตงานนี้.\n\nSources:\n[1] https://openai.com/news/rss.xml\n[2] https://blog.google/technology/ai/rss\n[3] https://deepmind.google/blog/rss.xml\n[4] https://aws.amazon.com/blogs/machine-learning/feed\n[5] https://engineering.fb.com/feed\n[6] https://nvidianews.nvidia.com/rss.xml\n",

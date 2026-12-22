@@ -23,9 +23,9 @@
           "atrTP": 2.5409,
           "atrValue": 0.0536,
           "atrUpdated": "2026-08-14",
-          "srSupport": 2.0574,
-          "srResist": 2.3186,
-          "srUpdated": "2026-12-21",
+          "srSupport": 2.0514,
+          "srResist": 2.3119,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -42,9 +42,9 @@
           "atrTP": 55.798,
           "atrValue": 1.516,
           "atrUpdated": "2026-08-14",
-          "srSupport": 35.5814,
-          "srResist": 53.2806,
-          "srUpdated": "2026-12-21",
+          "srSupport": 35.4774,
+          "srResist": 53.125,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -61,9 +61,9 @@
           "atrTP": 3.1818,
           "atrValue": 0.1073,
           "atrUpdated": "2026-08-14",
-          "srSupport": 1.9964,
-          "srResist": 2.7366,
-          "srUpdated": "2026-12-21",
+          "srSupport": 1.9906,
+          "srResist": 2.9294,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": true
         },
         {
@@ -76,9 +76,9 @@
           "parentTicker": "CRWD",
           "conversion": 250,
           "drCurrency": "USD",
-          "srSupport": 28.6205,
-          "srResist": 38.1927,
-          "srUpdated": "2026-12-21",
+          "srSupport": 28.5369,
+          "srResist": 38.0811,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -95,9 +95,9 @@
           "atrTP": 6.778,
           "atrValue": 0.1427,
           "atrUpdated": "2026-08-14",
-          "srSupport": 4.5197,
-          "srResist": 6.0069,
-          "srUpdated": "2026-12-21",
+          "srSupport": 4.4901,
+          "srResist": 5.9894,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -114,9 +114,9 @@
           "atrTP": 2.2642,
           "atrValue": 0.0681,
           "atrUpdated": "2026-08-14",
-          "srSupport": 1.945,
-          "srResist": 2.4713,
-          "srUpdated": "2026-12-21",
+          "srSupport": 1.9423,
+          "srResist": 2.4641,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -133,9 +133,9 @@
           "atrTP": 8.9533,
           "atrValue": 0.1844,
           "atrUpdated": "2026-08-14",
-          "srSupport": 7.5313,
-          "srResist": 9.5153,
-          "srUpdated": "2026-12-21",
+          "srSupport": 7.3092,
+          "srResist": 9.4875,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -152,9 +152,9 @@
           "atrTP": 39.8292,
           "atrValue": 0.8597,
           "atrUpdated": "2026-08-14",
-          "srSupport": 21.4907,
-          "srResist": 40.9579,
-          "srUpdated": "2026-12-21",
+          "srSupport": 21.1019,
+          "srResist": 40.8383,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -171,9 +171,9 @@
           "atrTP": 15.0196,
           "atrValue": 0.6065,
           "atrUpdated": "2026-08-14",
-          "srSupport": 10.5901,
-          "srResist": 17.6379,
-          "srUpdated": "2026-12-21",
+          "srSupport": 10.5592,
+          "srResist": 17.5864,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": true
         },
         {
@@ -190,9 +190,9 @@
           "atrTP": 4.558,
           "atrValue": 0.1993,
           "atrUpdated": "2026-08-14",
-          "srSupport": 3.2754,
-          "srResist": 4.7719,
-          "srUpdated": "2026-12-21",
+          "srSupport": 3.2658,
+          "srResist": 4.758,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -209,9 +209,9 @@
           "atrTP": 21.2432,
           "atrValue": 0.3811,
           "atrUpdated": "2026-08-14",
-          "srSupport": 17.2042,
-          "srResist": 21.4178,
-          "srUpdated": "2026-12-21",
+          "srSupport": 17.154,
+          "srResist": 21.3553,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -228,9 +228,9 @@
           "atrTP": 6.3519,
           "atrValue": 0.234,
           "atrUpdated": "2026-08-14",
-          "srSupport": 4.3625,
-          "srResist": 6.3154,
-          "srUpdated": "2026-12-21",
+          "srSupport": 4.3498,
+          "srResist": 6.297,
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         },
         {
@@ -625,7 +625,7 @@
           "atrUpdated": "2026-08-14",
           "srSupport": 94.8,
           "srResist": 150.59,
-          "srUpdated": "2026-12-21",
+          "srUpdated": "2026-12-22",
           "srResistIsExt": false
         }
       ],
@@ -6626,7 +6626,9 @@
     "MSFT_support": "2026-12-15T03:00:39.676Z",
     "AMZN_support": "2026-11-26T03:00:56.272Z",
     "PANW_resist": "2026-12-20T03:01:01.419Z",
-    "AVGO_resist": "2026-12-20T03:01:01.419Z"
+    "AVGO_resist": "2026-12-20T03:01:01.419Z",
+    "AMZN_resist": "2026-12-22T03:00:12.578Z",
+    "PLTR_resist": "2026-12-22T03:00:12.578Z"
   },
   "summary": {
     "totalPorts": 10,

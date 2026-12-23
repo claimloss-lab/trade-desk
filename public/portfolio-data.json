@@ -503,8 +503,8 @@
           "sector": "Mutual Fund",
           "underlying": "Krungsri Global Alloc A",
           "currency": "THB",
-          "currentNav": 13.4843,
-          "navDate": "2026-12-17"
+          "currentNav": 13.6904,
+          "navDate": "2026-12-21"
         },
         {
           "id": 2,
@@ -514,8 +514,8 @@
           "sector": "Mutual Fund",
           "underlying": "Mega World 30 Fund A",
           "currency": "THB",
-          "currentNav": 12.8998,
-          "navDate": "2026-12-17"
+          "currentNav": 13.1248,
+          "navDate": "2026-12-21"
         },
         {
           "id": 1778630716727,
@@ -525,8 +525,8 @@
           "sector": "Mutual Fund",
           "underlying": "กองทุนเปิดเคเคพี US500 - UNHEDGED ชนิด E",
           "currency": "THB",
-          "currentNav": 13.0552,
-          "navDate": "2026-12-17"
+          "currentNav": 13.3832,
+          "navDate": "2026-12-21"
         },
         {
           "id": 1778630781570,
@@ -536,8 +536,8 @@
           "sector": "Mutual Fund",
           "underlying": "กองทุนเปิดเคเคพี NDQ100 – UNHEDGED ชนิด E",
           "currency": "THB",
-          "currentNav": 17.0422,
-          "navDate": "2026-12-17"
+          "currentNav": 17.4154,
+          "navDate": "2026-12-21"
         }
       ]
     },
@@ -557,8 +557,8 @@
           "sector": "Mutual Fund",
           "underlying": "BBL Gold RMF",
           "currency": "THB",
-          "currentNav": 25.3565,
-          "navDate": "2026-12-18"
+          "currentNav": 24.9075,
+          "navDate": "2026-12-22"
         },
         {
           "id": 2,
@@ -568,8 +568,8 @@
           "sector": "Mutual Fund",
           "underlying": "RMF Binnotech",
           "currency": "THB",
-          "currentNav": 32.367,
-          "navDate": "2026-12-15"
+          "currentNav": 34.1243,
+          "navDate": "2026-12-18"
         },
         {
           "id": 3,
@@ -598,8 +598,8 @@
           "sector": "Mutual Fund",
           "underlying": "TLNDQINCOME-UH-X",
           "currency": "THB",
-          "currentNav": 10.8329,
-          "navDate": "2026-12-17"
+          "currentNav": 11.0414,
+          "navDate": "2026-12-21"
         }
       ],
       "cash": 0,

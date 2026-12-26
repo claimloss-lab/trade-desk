@@ -514,8 +514,8 @@
           "sector": "Mutual Fund",
           "underlying": "Mega World 30 Fund A",
           "currency": "THB",
-          "currentNav": 13.083,
-          "navDate": "2026-12-23"
+          "currentNav": 13.0878,
+          "navDate": "2026-12-24"
         },
         {
           "id": 1778630716727,
@@ -525,8 +525,8 @@
           "sector": "Mutual Fund",
           "underlying": "กองทุนเปิดเคเคพี US500 - UNHEDGED ชนิด E",
           "currency": "THB",
-          "currentNav": 13.3744,
-          "navDate": "2026-12-23"
+          "currentNav": 13.4307,
+          "navDate": "2026-12-24"
         },
         {
           "id": 1778630781570,
@@ -536,8 +536,8 @@
           "sector": "Mutual Fund",
           "underlying": "กองทุนเปิดเคเคพี NDQ100 – UNHEDGED ชนิด E",
           "currency": "THB",
-          "currentNav": 17.3172,
-          "navDate": "2026-12-23"
+          "currentNav": 17.3488,
+          "navDate": "2026-12-24"
         }
       ]
     },
@@ -557,8 +557,8 @@
           "sector": "Mutual Fund",
           "underlying": "BBL Gold RMF",
           "currency": "THB",
-          "currentNav": 24.9931,
-          "navDate": "2026-12-24"
+          "currentNav": 24.9891,
+          "navDate": "2026-12-25"
         },
         {
           "id": 2,
@@ -568,8 +568,8 @@
           "sector": "Mutual Fund",
           "underlying": "RMF Binnotech",
           "currency": "THB",
-          "currentNav": 33.8434,
-          "navDate": "2026-12-22"
+          "currentNav": 33.9247,
+          "navDate": "2026-12-23"
         },
         {
           "id": 3,
@@ -598,8 +598,8 @@
           "sector": "Mutual Fund",
           "underlying": "TLNDQINCOME-UH-X",
           "currency": "THB",
-          "currentNav": 11.0153,
-          "navDate": "2026-12-23"
+          "currentNav": 11.0443,
+          "navDate": "2026-12-24"
         }
       ],
       "cash": 0,
